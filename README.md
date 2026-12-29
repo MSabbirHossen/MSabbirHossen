@@ -1,7 +1,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:3B82F6&height=120&section=header"/>
 
 <p align="center">
-  <img src="https://github.com/MSabbirHossen/Md_Sabbir_Hossen/blob/main/GITHUB_BANNER.png" width="100%" alt="GitHub Banner"/>
+  <img src="https://github.com/MSabbirHossen/MSabbirHossen/blob/main/GITHUB_BANNER.png" width="100%" alt="GitHub Banner"/>
 </p>
 
 <p align="center">
