@@ -259,9 +259,9 @@ A preparation tracker for students moving to Madinah, especially new students of
 
 ### 🤝 Community Administrator & Peer Mentor
 
-**Bangladeshi Saudi Scholarship Community** · 2025 – Present · Voluntary
+**[Islamic University of Madina Facebook Group](https://www.facebook.com/groups/islamicuniversityofmadina)** · 2025 – Present · Voluntary
 
-- Help run a community of **8,000+ members** for Bangladeshi students applying to Saudi universities, free of charge.
+- Help run a community of **10,000+ members** for Bangladeshi students applying to Saudi universities, free of charge.
 - Personally guided about **350 applicants** through documents, requirements and portal submissions in the 2026 intake.
 - Across the community, **51 applicants** were selected by universities and **15** received final admission with a visa.
 
