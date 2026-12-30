@@ -332,7 +332,7 @@ A preparation tracker for students moving to Madinah, especially new students of
 
 | Field                | Details                                                                            |
 | -------------------- | ---------------------------------------------------------------------------------- |
-| 📍 **Location**      | Madinah, Saudi Arabia (open to remote & relocation)                                |
+| 📍 **Location**      | Madinah, Saudi Arabia (open to remote work)                                        |
 | 💼 **Available for** | Remote roles, internships, junior full-stack opportunities                         |
 | 📧 **Email**         | mshossen724@gmail.com                                                              |
 | 🌐 **Portfolio**     | [msabbirhossen.github.io](https://msabbirhossen.github.io/)                        |
