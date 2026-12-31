@@ -37,6 +37,23 @@ I believe technology should be created with intention: to solve problems and cre
 
 ---
 
+## 📈 GitHub Analytics
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=MSabbirHossen&theme=github-dark&hide_border=true" alt="GitHub contribution streak"/>
+</p>
+<p align="center">
+  <img src="https://activity-graph.vercel.app/graph?username=MSabbirHossen&theme=github-compact&hide_border=true" alt="GitHub activity graph"/>
+</p>
+
+### 🐍 Contribution Snake
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/MSabbirHossen/MSabbirHossen/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake"/>
+</p>
+
+---
+
 ## 🌱 Currently Learning & Building
 
 - 🔭 Building modern full-stack web applications.
@@ -294,23 +311,6 @@ A preparation tracker for students moving to Madinah, especially new students of
 - ✅ Basic IT Course
 - ✅ IELTS Academic — Band 7.0
 - 🚧 More certifications coming soon...
-
----
-
-## 📈 GitHub Analytics
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=MSabbirHossen&theme=github-dark&hide_border=true" alt="GitHub contribution streak"/>
-</p>
-<p align="center">
-  <img src="https://activity-graph.vercel.app/graph?username=MSabbirHossen&theme=github-compact&hide_border=true" alt="GitHub activity graph"/>
-</p>
-
-### 🐍 Contribution Snake
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/MSabbirHossen/MSabbirHossen/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake"/>
-</p>
 
 ---
 
