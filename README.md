@@ -130,80 +130,13 @@ A preparation tracker for students moving to Madinah, especially new students of
 - 🔗 **Repository:** [Madinah-Prep](https://github.com/MSabbirHossen/Madinah-Prep)
 - 📖 **Case Study:** [How I built it](https://msabbirhossen.github.io/projects/madinah-prep)
 
-### 🌐 Digital Life Lessons
+### 📂 More Projects
 
-<p align="center">
-  <a href="https://digital-life-lessons-client.vercel.app/">
-    <img src="https://raw.githubusercontent.com/MSabbirHossen/MSabbirHossen.github.io/b0810c4d71598a7f7c94a0b7a5b06b3bfdbccb82/public/screenshots/themed/digital-life-lessons-light.webp" alt="Digital Life Lessons home page" width="100%"/>
-  </a>
-</p>
-
-A community platform where people write, share and discover real life lessons, with authenticated access, a one-time Stripe payment for premium content and role-based admin moderation.
-
-- **Tech stack:** MongoDB, Express 5, React 19, Node.js, Firebase Auth, Stripe API, Vite, Tailwind CSS
-- 🔗 **Live Demo:** [Digital Life Lessons](https://digital-life-lessons-client.vercel.app/)
-- 🔗 **Repository:** [Digital-Life-Lessons](https://github.com/MSabbirHossen/Digital-Life-Lessons)
-- 📖 **Case Study:** [How I built it](https://msabbirhossen.github.io/projects/digital-life-lessons)
-
-### 📦 ImportHub
-
-<p align="center">
-  <a href="https://import-export-hub-client.vercel.app/">
-    <img src="https://raw.githubusercontent.com/MSabbirHossen/MSabbirHossen.github.io/b0810c4d71598a7f7c94a0b7a5b06b3bfdbccb82/public/screenshots/themed/import-export-hub-light.webp" alt="ImportHub home page" width="100%"/>
-  </a>
-</p>
-
-A full-stack marketplace that connects exporters with importers. Browse products, manage listings and request imports. A request holds its stock at once, then moves from pending to confirmed, shipped and delivered. It is backed by an MVC REST API with Firebase token checks, a CORS whitelist and rate limiting.
-
-- **Tech stack:** MongoDB Atlas, Express.js, React 19, Node.js, Firebase Admin SDK, Helmet, Vite, Tailwind CSS
-- 🔗 **Live Demo:** [ImportHub](https://import-export-hub-client.vercel.app/)
-- 🔗 **Repository:** [export-import-project](https://github.com/MSabbirHossen/export-import-project)
-- 📖 **Case Study:** [How I built it](https://msabbirhossen.github.io/projects/export-import-project)
-
-### 🎬 MovieExplorer - Discover TV Shows & Movies
-
-<p align="center">
-  <a href="https://movieexplorer-pink.vercel.app">
-    <img src="https://raw.githubusercontent.com/MSabbirHossen/MSabbirHossen.github.io/b0810c4d71598a7f7c94a0b7a5b06b3bfdbccb82/public/screenshots/themed/movie-explorer-light.webp" alt="MovieExplorer home page" width="100%"/>
-  </a>
-</p>
-
-A React app for discovering TV shows and movies through the TVMaze API. Browse a paginated catalog, search with debounced requests, filter and sort titles, read full show details and save favorites to a persistent watchlist.
-
-- **Tech stack:** React 19, Vite, Tailwind CSS v4, Context API, TVMaze REST API, localStorage
-- 🔗 **Live Demo:** [MovieExplorer](https://movieexplorer-pink.vercel.app)
-- 🔗 **Repository:** [movieExplorer](https://github.com/MSabbirHossen/movieExplorer)
-- 📖 **Case Study:** [How I built it](https://msabbirhossen.github.io/projects/movie-explorer)
-
-### 🎮 GameHub - Online Game Library
-
-<p align="center">
-  <a href="https://online-game-library.web.app/">
-    <img src="https://raw.githubusercontent.com/MSabbirHossen/MSabbirHossen.github.io/b0810c4d71598a7f7c94a0b7a5b06b3bfdbccb82/public/screenshots/themed/game-library-light.webp" alt="GameHub home page" width="100%"/>
-  </a>
-</p>
-
-A shelf of 22 mobile games. Browse by type, compare App Store rating, download size and requirements, open each game in the official store, sign in, and keep a personal shelf saved on your device.
-
-- **Tech stack:** React 19, Vite, Firebase Auth, Tailwind CSS v4, React Router
-- 🔗 **Live Demo:** [GameHub](https://online-game-library.web.app/)
-- 🔗 **Repository:** [Online-Game-Library](https://github.com/MSabbirHossen/Online-Game-Library)
-- 📖 **Case Study:** [How I built it](https://msabbirhossen.github.io/projects/online-game-library)
-
-### 📱 Personal App Store
-
-<p align="center">
-  <a href="https://personal-app-store-89cac.web.app/">
-    <img src="https://raw.githubusercontent.com/MSabbirHossen/MSabbirHossen.github.io/b0810c4d71598a7f7c94a0b7a5b06b3bfdbccb82/public/screenshots/themed/app-store-light.webp" alt="Personal App Store home page" width="100%"/>
-  </a>
-</p>
-
-An app discovery platform with search, sorting, Google, GitHub and email sign-in, protected routes and saved installation tracking.
-
-- **Tech stack:** React 19, Vite, Firebase Auth, React Router 7, Tailwind CSS, DaisyUI, Recharts
-- 🔗 **Live Demo:** [Personal App Store](https://personal-app-store-89cac.web.app/)
-- 🔗 **Repository:** [Personal_App-Store_Authentication](https://github.com/MSabbirHossen/Personal_App-Store_Authentication)
-- 📖 **Case Study:** [How I built it](https://msabbirhossen.github.io/projects/personal-app-store)
+- **[Digital Life Lessons](https://digital-life-lessons-client.vercel.app/):** a community platform for writing and sharing real life lessons, with a one-time Stripe payment for premium content and admin moderation. *React 19, Express 5, MongoDB, Firebase Auth, Stripe* · [Repository](https://github.com/MSabbirHossen/Digital-Life-Lessons) · [Case study](https://msabbirhossen.github.io/projects/digital-life-lessons)
+- **[ImportHub](https://import-export-hub-client.vercel.app/):** a full-stack marketplace that connects exporters with importers, with product listings, import requests and order tracking. *React 19, Express, MongoDB Atlas, Firebase* · [Repository](https://github.com/MSabbirHossen/export-import-project) · [Case study](https://msabbirhossen.github.io/projects/export-import-project)
+- **[MovieExplorer](https://movieexplorer-pink.vercel.app):** a React app for finding TV shows and movies through the TVMaze API, with search, filters and a saved watchlist. *React 19, Vite, Tailwind CSS v4* · [Repository](https://github.com/MSabbirHossen/movieExplorer) · [Case study](https://msabbirhossen.github.io/projects/movie-explorer)
+- **[GameHub](https://online-game-library.web.app/):** a shelf of 22 mobile games to browse by type and compare by rating, size and requirements. *React 19, Vite, Firebase Auth* · [Repository](https://github.com/MSabbirHossen/Online-Game-Library) · [Case study](https://msabbirhossen.github.io/projects/online-game-library)
+- **[Personal App Store](https://personal-app-store-89cac.web.app/):** an app discovery platform with search, sorting, sign-in and saved installs. *React 19, Vite, Firebase Auth* · [Repository](https://github.com/MSabbirHossen/Personal_App-Store_Authentication) · [Case study](https://msabbirhossen.github.io/projects/personal-app-store)
 
 ### 🛠️ Also in Progress
 
