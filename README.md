@@ -289,8 +289,8 @@ An app discovery platform with search, sorting, Google, GitHub and email sign-in
 
 | Period      | Degree                                                 | Institution                                              |
 | ----------- | ------------------------------------------------------ | -------------------------------------------------------- |
-| 2023 – Now  | **BSc in Computer Science**                            | Faculty of Science, Islamic University of Madinah        |
-| 2021 – 2023 | **Diploma in Arabic Language for Non-Native Speakers** | Arabic Language Institute, Islamic University of Madinah |
+| 2025 – Now  | **BSc in Computer Science**                            | Faculty of Science, Islamic University of Madinah        |
+| 2024 – 2025 | **Diploma in Arabic Language for Non-Native Speakers** | Arabic Language Institute, Islamic University of Madinah |
 | 2019 – 2021 | **Higher Secondary (Alim), Science**                   | Ta’mirul Millat Kamil Madrasah, Tongi, Gazipur           |
 | 2017 – 2019 | **Secondary School (Dakhil), Science**                 | Setabgonj Kamil Madrasah, Dinajpur                       |
 
