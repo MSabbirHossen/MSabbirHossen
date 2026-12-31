@@ -29,7 +29,7 @@
 
 ## 🚀 About Me
 
-I'm a Bangladeshi student at the **Islamic University of Madinah (Saudi Arabia)**, studying for a **BSc in Computer Science**. I build full-stack web apps with **React, TypeScript, Node.js, Express and MongoDB**. My main projects are **Report BD**, **ETA** and **Life OS**.
+I'm a Bangladeshi student at the **Islamic University of Madinah (Saudi Arabia)**, studying for a **BSc in Computer Science**. I build full-stack web apps with **React, TypeScript, Node.js, Express and MongoDB**. My main projects are **BPS Report**, **ETA** and **Life OS**.
 
 I started with HTML and CSS, moved into JavaScript, and that path led me to the MERN stack. My goal is to become a professional **Full-Stack Developer** and, in the long term, to launch my own software company.
 
@@ -70,18 +70,18 @@ I believe technology should be created with intention: to solve problems and cre
 
 ## 📌 Featured Projects
 
-### 📗 Report BD - Personal Reporting & Mentorship Platform
+### 📗 BPS Report - Personal Reporting & Mentorship Platform
 
 <p align="center">
   <a href="https://personalreport-iota.vercel.app/">
-    <img src="https://raw.githubusercontent.com/MSabbirHossen/MSabbirHossen.github.io/b0810c4d71598a7f7c94a0b7a5b06b3bfdbccb82/public/screenshots/themed/reportbd-light.webp" alt="Report BD home page" width="100%"/>
+    <img src="https://raw.githubusercontent.com/MSabbirHossen/MSabbirHossen.github.io/b0810c4d71598a7f7c94a0b7a5b06b3bfdbccb82/public/screenshots/themed/reportbd-light.webp" alt="BPS Report home page" width="100%"/>
   </a>
 </p>
 
-A multi-tenant, mobile-first platform where students log their day and mentors review it, in Bengali, English and Arabic (RTL). It covers daily reports, monthly plans, printable A4 reports, two-way advice and role-based access. Revision checks stop two people from overwriting each other's work, and the shared calculation package has 148 automated tests.
+A mobile-first platform where students log their day and mentors review it, in Bengali, English and Arabic (RTL). It covers daily reports, monthly plans, printable A4 reports, two-way advice and role-based access. Revision checks stop two people from overwriting each other's work, and the shared calculation package has 169 automated tests.
 
-- **Tech stack:** TypeScript, React 19, Node.js, Express, MongoDB Atlas, Firebase Auth, Tailwind CSS, TanStack Query, Zod, Docker, Vercel
-- 🔗 **Live Demo:** [Report BD](https://personalreport-iota.vercel.app/)
+- **Tech stack:** TypeScript, React 19, Node.js, Express, MongoDB Atlas, Firebase Auth, Tailwind CSS, TanStack Query, Zod, Capacitor, Docker, Vercel
+- 🔗 **Live Demo:** [BPS Report](https://personalreport-iota.vercel.app/)
 - 🔗 **Repository:** [personalreport](https://github.com/MSabbirHossen/personalreport)
 - 📖 **Case Study:** [How I built it](https://msabbirhossen.github.io/projects/report-bd)
 
@@ -93,9 +93,9 @@ A multi-tenant, mobile-first platform where students log their day and mentors r
   </a>
 </p>
 
-A multi-tenant academic and training platform in one Turborepo monorepo. It covers curriculum planning, exams timed and scored on the server, live attendance, GPA gradebooks, guardian monitoring, tuition billing, English and Arabic (RTL) interfaces, an offline-first PWA and an AI study assistant ("Ask ETA").
+An academic and training platform in one Turborepo monorepo. It covers curriculum planning, exams timed and scored on the server, live attendance, GPA gradebooks, guardian monitoring, tuition billing, pages in English, Bengali and Arabic (RTL), an offline-first PWA and an AI study assistant ("Ask ETA").
 
-- **Tech stack:** TypeScript, Next.js 15, React 19, Node.js, Express, MongoDB Atlas, Firebase Auth, Tailwind CSS v4, Turborepo, OpenAI (RAG), Vercel
+- **Tech stack:** TypeScript, Next.js 16, React 19, Node.js, Express, MongoDB Atlas, Firebase Auth, Tailwind CSS v4, Turborepo, OpenAI (RAG), Vercel
 - 🔗 **Live Demo:** [ETA Platform](https://eta-web-omega.vercel.app/)
 - 🔗 **Repository:** [ETA](https://github.com/MSabbirHossen/ETA)
 - 📖 **Case Study:** [How I built it](https://msabbirhossen.github.io/projects/eta-digital-education-platform)
@@ -103,17 +103,32 @@ A multi-tenant academic and training platform in one Turborepo monorepo. It cove
 ### 🧭 Life OS - Personal Operating System
 
 <p align="center">
-  <a href="https://lifeosclient.vercel.app">
+  <a href="https://life-os-lime-pi.vercel.app">
     <img src="https://raw.githubusercontent.com/MSabbirHossen/MSabbirHossen.github.io/b0810c4d71598a7f7c94a0b7a5b06b3bfdbccb82/public/screenshots/themed/life-os-light.webp" alt="Life OS home page" width="100%"/>
   </a>
 </p>
 
-A single-user dashboard that brings prayer times, journaling, finance, habits, fitness, goals, Islamic tracking, study and reports onto one daily screen, with health and finance charts and a one-click JSON export.
+A single-user dashboard that brings prayer times, journaling, finance, habits, fitness, goals, Islamic tracking, study and reports onto one daily screen, with health and finance charts and a one-click JSON export. It plans each week of workouts and meals, estimates the nutrition of a meal from a photo, and also runs as an Android test app.
 
-- **Tech stack:** React, Vite, Tailwind CSS, Node.js, Express, MongoDB, JWT, bcrypt, Recharts, Vercel
-- 🔗 **Live Demo:** [Life OS](https://lifeosclient.vercel.app)
+- **Tech stack:** React 19, Vite, Tailwind CSS, Node.js, Express, MongoDB, JWT, bcrypt, Recharts, Capacitor, Gemini API, Vercel
+- 🔗 **Live Demo:** [Life OS](https://life-os-lime-pi.vercel.app)
 - 🔗 **Repository:** [Life-OS](https://github.com/MSabbirHossen/Life-OS)
 - 📖 **Case Study:** [How I built it](https://msabbirhossen.github.io/projects/life-os)
+
+### 🕌 Madinah Prep - Travel Checklist for Students
+
+<p align="center">
+  <a href="https://msabbirhossen.github.io/Madinah-Prep/">
+    <img src="screenshots/madinah-prep.png" alt="Madinah Prep home page" width="100%"/>
+  </a>
+</p>
+
+A preparation tracker for students moving to Madinah, especially new students of the Islamic University of Madinah. It has 135 checklist items in 9 categories, works in English, Bengali and Arabic (RTL), needs no account, and exports to PNG, PDF or a JSON backup.
+
+- **Tech stack:** React 19, TypeScript, Vite, Tailwind CSS v4, i18next, Vitest
+- 🔗 **Live Demo:** [Madinah Prep](https://msabbirhossen.github.io/Madinah-Prep/)
+- 🔗 **Repository:** [Madinah-Prep](https://github.com/MSabbirHossen/Madinah-Prep)
+- 📖 **Case Study:** [How I built it](https://msabbirhossen.github.io/projects/madinah-prep)
 
 ### 🌐 Digital Life Lessons
 
@@ -123,25 +138,25 @@ A single-user dashboard that brings prayer times, journaling, finance, habits, f
   </a>
 </p>
 
-A community platform where people write, share and discover real life lessons, with authenticated access, Stripe checkout for premium content and role-based admin moderation.
+A community platform where people write, share and discover real life lessons, with authenticated access, a one-time Stripe payment for premium content and role-based admin moderation.
 
-- **Tech stack:** MongoDB, Express.js, React 18, Node.js, Firebase Auth, Stripe API, Vite, Tailwind CSS
+- **Tech stack:** MongoDB, Express 5, React 19, Node.js, Firebase Auth, Stripe API, Vite, Tailwind CSS
 - 🔗 **Live Demo:** [Digital Life Lessons](https://digital-life-lessons-client.vercel.app/)
 - 🔗 **Repository:** [Digital-Life-Lessons](https://github.com/MSabbirHossen/Digital-Life-Lessons)
 - 📖 **Case Study:** [How I built it](https://msabbirhossen.github.io/projects/digital-life-lessons)
 
-### 📦 Import Export Hub
+### 📦 ImportHub
 
 <p align="center">
   <a href="https://import-export-hub-client.vercel.app/">
-    <img src="https://raw.githubusercontent.com/MSabbirHossen/MSabbirHossen.github.io/b0810c4d71598a7f7c94a0b7a5b06b3bfdbccb82/public/screenshots/themed/import-export-hub-light.webp" alt="Import Export Hub home page" width="100%"/>
+    <img src="https://raw.githubusercontent.com/MSabbirHossen/MSabbirHossen.github.io/b0810c4d71598a7f7c94a0b7a5b06b3bfdbccb82/public/screenshots/themed/import-export-hub-light.webp" alt="ImportHub home page" width="100%"/>
   </a>
 </p>
 
-A full-stack marketplace that connects exporters with importers. Browse products, manage listings and import stock, backed by an MVC REST API with Firebase token checks, a CORS whitelist and rate limiting.
+A full-stack marketplace that connects exporters with importers. Browse products, manage listings and request imports. A request holds its stock at once, then moves from pending to confirmed, shipped and delivered. It is backed by an MVC REST API with Firebase token checks, a CORS whitelist and rate limiting.
 
-- **Tech stack:** MongoDB Atlas, Express.js, React 18, Node.js, Firebase Admin SDK, Helmet, Vite, Tailwind CSS
-- 🔗 **Live Demo:** [Import Export Hub](https://import-export-hub-client.vercel.app/)
+- **Tech stack:** MongoDB Atlas, Express.js, React 19, Node.js, Firebase Admin SDK, Helmet, Vite, Tailwind CSS
+- 🔗 **Live Demo:** [ImportHub](https://import-export-hub-client.vercel.app/)
 - 🔗 **Repository:** [export-import-project](https://github.com/MSabbirHossen/export-import-project)
 - 📖 **Case Study:** [How I built it](https://msabbirhossen.github.io/projects/export-import-project)
 
@@ -168,9 +183,9 @@ A React app for discovering TV shows and movies through the TVMaze API. Browse a
   </a>
 </p>
 
-A colorful game library for browsing, searching and exploring mobile games, with ratings, sizes and phone requirements to check before you download, plus sign-in and a personal shelf.
+A shelf of 22 mobile games. Browse by type, compare App Store rating, download size and requirements, open each game in the official store, sign in, and keep a personal shelf saved on your device.
 
-- **Tech stack:** React 19, Vite, Firebase, Tailwind CSS v4, DaisyUI, Framer Motion
+- **Tech stack:** React 19, Vite, Firebase Auth, Tailwind CSS v4, React Router
 - 🔗 **Live Demo:** [GameHub](https://online-game-library.web.app/)
 - 🔗 **Repository:** [Online-Game-Library](https://github.com/MSabbirHossen/Online-Game-Library)
 - 📖 **Case Study:** [How I built it](https://msabbirhossen.github.io/projects/online-game-library)
@@ -190,24 +205,10 @@ An app discovery platform with search, sorting, Google, GitHub and email sign-in
 - 🔗 **Repository:** [Personal_App-Store_Authentication](https://github.com/MSabbirHossen/Personal_App-Store_Authentication)
 - 📖 **Case Study:** [How I built it](https://msabbirhossen.github.io/projects/personal-app-store)
 
-### 🕌 Madinah Prep - Travel Checklist for Students
-
-<p align="center">
-  <a href="https://msabbirhossen.github.io/Madinah-Prep/">
-    <img src="screenshots/madinah-prep.png" alt="Madinah Prep home page" width="100%"/>
-  </a>
-</p>
-
-A preparation tracker for students moving to Madinah, especially new students of the Islamic University of Madinah. It has 135 checklist items in 9 categories, works in English, Bengali and Arabic (RTL), needs no account, and exports to PNG, PDF or a JSON backup.
-
-- **Tech stack:** React 19, TypeScript, Vite, Tailwind CSS v4, i18next, Vitest
-- 🔗 **Live Demo:** [Madinah Prep](https://msabbirhossen.github.io/Madinah-Prep/)
-- 🔗 **Repository:** [Madinah-Prep](https://github.com/MSabbirHossen/Madinah-Prep)
-
 ### 🛠️ Also in Progress
 
 - **[EduClip-AI](https://github.com/MSabbirHossen/EduClip-AI):** a local-first Mac app for turning long Arabic lectures into Shorts, multilingual subtitles, chapters and study notes.
-- **[Communication System](https://github.com/MSabbirHossen/communication-system):** a privacy-focused, end-to-end encrypted 1:1 messaging app for web, Android and iOS.
+- **[Communication System](https://github.com/MSabbirHossen/communication-system):** a privacy-focused, end-to-end encrypted 1:1 messaging app for web, Android and iOS, built on Matrix. There is no public version yet. [Case study](https://msabbirhossen.github.io/projects/communication-system).
 
 ---
 
@@ -338,7 +339,7 @@ A preparation tracker for students moving to Madinah, especially new students of
 | 🌐 **Portfolio**     | [msabbirhossen.github.io](https://msabbirhossen.github.io/)                        |
 | 📄 **CV**            | [One-page PDF](https://msabbirhossen.github.io/resume/Md_Sabbir_Hossen_Resume.pdf) |
 | 🔗 **LinkedIn**      | [in/sabb1rhossen](https://www.linkedin.com/in/sabb1rhossen/)                       |
-| 🤖 **For AI tools**  | [llms.txt](llms.txt), a short summary of my profile                                |
+| 🤖 **For AI tools**  | [llms.txt](https://msabbirhossen.github.io/llms.txt), a short summary of my profile                                |
 
 ---
 
