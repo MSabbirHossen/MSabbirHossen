@@ -19,8 +19,8 @@
 </p>
 
 <p align="center">
-  <a href="https://sabb1rhossen.github.io/"><b>Portfolio</b></a> ·
-  <a href="https://sabb1rhossen.github.io/resume/Md_Sabbir_Hossen_Resume.pdf"><b>CV (PDF)</b></a> ·
+  <a href="https://sabb1rhossen.com/"><b>Portfolio</b></a> ·
+  <a href="https://sabb1rhossen.com/resume/Md_Sabbir_Hossen_Resume.pdf"><b>CV (PDF)</b></a> ·
   <a href="https://www.linkedin.com/in/sabb1rhossen/"><b>LinkedIn</b></a> ·
   <a href="mailto:mshossen724@gmail.com"><b>Email</b></a>
 </p>
@@ -83,7 +83,7 @@ A mobile-first platform where students log their day and mentors review it, in B
 - **Tech stack:** TypeScript, React 19, Node.js, Express, MongoDB Atlas, Firebase Auth, Tailwind CSS, TanStack Query, Zod, Capacitor, Docker, Vercel
 - 🔗 **Live Demo:** [BPS Report](https://personalreport-iota.vercel.app/)
 - 🔗 **Repository:** [personalreport](https://github.com/sabb1rhossen/personalreport)
-- 📖 **Case Study:** [How I built it](https://sabb1rhossen.github.io/projects/report-bd)
+- 📖 **Case Study:** [How I built it](https://sabb1rhossen.com/projects/report-bd)
 
 ### 🎓 Exploratory Training Academy (ETA) - Full-Stack EdTech Monorepo
 
@@ -98,7 +98,7 @@ An academic and training platform in one Turborepo monorepo. It covers curriculu
 - **Tech stack:** TypeScript, Next.js 16, React 19, Node.js, Express, MongoDB Atlas, Firebase Auth, Tailwind CSS v4, Turborepo, OpenAI (RAG), Vercel
 - 🔗 **Live Demo:** [ETA Platform](https://eta-web-omega.vercel.app/)
 - 🔗 **Repository:** [ETA](https://github.com/sabb1rhossen/ETA)
-- 📖 **Case Study:** [How I built it](https://sabb1rhossen.github.io/projects/eta-digital-education-platform)
+- 📖 **Case Study:** [How I built it](https://sabb1rhossen.com/projects/eta-digital-education-platform)
 
 ### 🧭 Life OS - Personal Operating System
 
@@ -113,12 +113,12 @@ A single-user dashboard that brings prayer times, journaling, finance, habits, f
 - **Tech stack:** React 19, Vite, Tailwind CSS, Node.js, Express, MongoDB, JWT, bcrypt, Recharts, Capacitor, Gemini API, Vercel
 - 🔗 **Live Demo:** [Life OS](https://life-os-lime-pi.vercel.app)
 - 🔗 **Repository:** [Life-OS](https://github.com/sabb1rhossen/Life-OS)
-- 📖 **Case Study:** [How I built it](https://sabb1rhossen.github.io/projects/life-os)
+- 📖 **Case Study:** [How I built it](https://sabb1rhossen.com/projects/life-os)
 
 ### 🕌 Madinah Prep - Travel Checklist for Students
 
 <p align="center">
-  <a href="https://sabb1rhossen.github.io/Madinah-Prep/">
+  <a href="https://sabb1rhossen.com/Madinah-Prep/">
     <img src="screenshots/madinah-prep.png" alt="Madinah Prep home page" width="100%"/>
   </a>
 </p>
@@ -126,22 +126,22 @@ A single-user dashboard that brings prayer times, journaling, finance, habits, f
 A preparation tracker for students moving to Madinah, especially new students of the Islamic University of Madinah. It has 135 checklist items in 9 categories, works in English, Bengali and Arabic (RTL), needs no account, and exports to PNG, PDF or a JSON backup.
 
 - **Tech stack:** React 19, TypeScript, Vite, Tailwind CSS v4, i18next, Vitest
-- 🔗 **Live Demo:** [Madinah Prep](https://sabb1rhossen.github.io/Madinah-Prep/)
+- 🔗 **Live Demo:** [Madinah Prep](https://sabb1rhossen.com/Madinah-Prep/)
 - 🔗 **Repository:** [Madinah-Prep](https://github.com/sabb1rhossen/Madinah-Prep)
-- 📖 **Case Study:** [How I built it](https://sabb1rhossen.github.io/projects/madinah-prep)
+- 📖 **Case Study:** [How I built it](https://sabb1rhossen.com/projects/madinah-prep)
 
 ### 📂 More Projects
 
-- **[Digital Life Lessons](https://digital-life-lessons-client.vercel.app/):** a community platform for writing and sharing real life lessons, with a one-time Stripe payment for premium content and admin moderation. *React 19, Express 5, MongoDB, Firebase Auth, Stripe* · [Repository](https://github.com/sabb1rhossen/Digital-Life-Lessons) · [Case study](https://sabb1rhossen.github.io/projects/digital-life-lessons)
-- **[ImportHub](https://import-export-hub-client.vercel.app/):** a full-stack marketplace that connects exporters with importers, with product listings, import requests and order tracking. *React 19, Express, MongoDB Atlas, Firebase* · [Repository](https://github.com/sabb1rhossen/export-import-project) · [Case study](https://sabb1rhossen.github.io/projects/export-import-project)
-- **[MovieExplorer](https://movieexplorer-pink.vercel.app):** a React app for finding TV shows and movies through the TVMaze API, with search, filters and a saved watchlist. *React 19, Vite, Tailwind CSS v4* · [Repository](https://github.com/sabb1rhossen/movieExplorer) · [Case study](https://sabb1rhossen.github.io/projects/movie-explorer)
-- **[GameHub](https://online-game-library.web.app/):** a shelf of 22 mobile games to browse by type and compare by rating, size and requirements. *React 19, Vite, Firebase Auth* · [Repository](https://github.com/sabb1rhossen/Online-Game-Library) · [Case study](https://sabb1rhossen.github.io/projects/online-game-library)
-- **[Personal App Store](https://personal-app-store-89cac.web.app/):** an app discovery platform with search, sorting, sign-in and saved installs. *React 19, Vite, Firebase Auth* · [Repository](https://github.com/sabb1rhossen/Personal_App-Store_Authentication) · [Case study](https://sabb1rhossen.github.io/projects/personal-app-store)
+- **[Digital Life Lessons](https://digital-life-lessons-client.vercel.app/):** a community platform for writing and sharing real life lessons, with a one-time Stripe payment for premium content and admin moderation. *React 19, Express 5, MongoDB, Firebase Auth, Stripe* · [Repository](https://github.com/sabb1rhossen/Digital-Life-Lessons) · [Case study](https://sabb1rhossen.com/projects/digital-life-lessons)
+- **[ImportHub](https://import-export-hub-client.vercel.app/):** a full-stack marketplace that connects exporters with importers, with product listings, import requests and order tracking. *React 19, Express, MongoDB Atlas, Firebase* · [Repository](https://github.com/sabb1rhossen/export-import-project) · [Case study](https://sabb1rhossen.com/projects/export-import-project)
+- **[MovieExplorer](https://movieexplorer-pink.vercel.app):** a React app for finding TV shows and movies through the TVMaze API, with search, filters and a saved watchlist. *React 19, Vite, Tailwind CSS v4* · [Repository](https://github.com/sabb1rhossen/movieExplorer) · [Case study](https://sabb1rhossen.com/projects/movie-explorer)
+- **[GameHub](https://online-game-library.web.app/):** a shelf of 22 mobile games to browse by type and compare by rating, size and requirements. *React 19, Vite, Firebase Auth* · [Repository](https://github.com/sabb1rhossen/Online-Game-Library) · [Case study](https://sabb1rhossen.com/projects/online-game-library)
+- **[Personal App Store](https://personal-app-store-89cac.web.app/):** an app discovery platform with search, sorting, sign-in and saved installs. *React 19, Vite, Firebase Auth* · [Repository](https://github.com/sabb1rhossen/Personal_App-Store_Authentication) · [Case study](https://sabb1rhossen.com/projects/personal-app-store)
 
 ### 🛠️ Also in Progress
 
 - **[EduClip-AI](https://github.com/sabb1rhossen/EduClip-AI):** a local-first Mac app for turning long Arabic lectures into Shorts, multilingual subtitles, chapters and study notes.
-- **[Communication System](https://github.com/sabb1rhossen/communication-system):** a privacy-focused, end-to-end encrypted 1:1 messaging app for web, Android and iOS, built on Matrix. There is no public version yet. [Case study](https://sabb1rhossen.github.io/projects/communication-system).
+- **[Communication System](https://github.com/sabb1rhossen/communication-system):** a privacy-focused, end-to-end encrypted 1:1 messaging app for web, Android and iOS, built on Matrix. There is no public version yet. [Case study](https://sabb1rhossen.com/projects/communication-system).
 
 ---
 
@@ -251,7 +251,7 @@ A preparation tracker for students moving to Madinah, especially new students of
 ## 🤝 Let's Connect
 
 <p align="center">
-  <a href="https://sabb1rhossen.github.io/" title="Portfolio Website"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-000?style=for-the-badge&logo=vercel&logoColor=white"/></a>
+  <a href="https://sabb1rhossen.com/" title="Portfolio Website"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-000?style=for-the-badge&logo=vercel&logoColor=white"/></a>
   <a href="https://www.linkedin.com/in/sabb1rhossen/" title="LinkedIn Profile"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
   <a href="mailto:mshossen724@gmail.com" title="Send me an Email"><img alt="Email" src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
   <a href="https://t.me/sabb1rhossen" title="Telegram"><img alt="Telegram" src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white"/></a>
@@ -269,10 +269,10 @@ A preparation tracker for students moving to Madinah, especially new students of
 | 📍 **Location**      | Madinah, Saudi Arabia (open to remote work)                                        |
 | 💼 **Available for** | Remote roles, internships, junior full-stack opportunities                         |
 | 📧 **Email**         | mshossen724@gmail.com                                                              |
-| 🌐 **Portfolio**     | [sabb1rhossen.github.io](https://sabb1rhossen.github.io/)                        |
-| 📄 **CV**            | [One-page PDF](https://sabb1rhossen.github.io/resume/Md_Sabbir_Hossen_Resume.pdf) |
+| 🌐 **Portfolio**     | [sabb1rhossen.com](https://sabb1rhossen.com/)                        |
+| 📄 **CV**            | [One-page PDF](https://sabb1rhossen.com/resume/Md_Sabbir_Hossen_Resume.pdf) |
 | 🔗 **LinkedIn**      | [in/sabb1rhossen](https://www.linkedin.com/in/sabb1rhossen/)                       |
-| 🤖 **For AI tools**  | [llms.txt](https://sabb1rhossen.github.io/llms.txt), a short summary of my profile                                |
+| 🤖 **For AI tools**  | [llms.txt](https://sabb1rhossen.com/llms.txt), a short summary of my profile                                |
 
 ---
 
